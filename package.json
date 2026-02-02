@@ -1,0 +1,12 @@
+{
+  "name": "expresslearning",
+  "version": "1.0.0",
+  "description": "this is to learn express",
+  "license": "ISC",
+  "author": "munaf",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  }
+}
